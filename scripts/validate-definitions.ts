@@ -1,0 +1,1 @@
+import {communityFeatures,codingFeatureSchema} from '@fdl-forge/definitions';for(const feature of communityFeatures)codingFeatureSchema.parse(feature);console.log(`Validated ${communityFeatures.length} definitions`);

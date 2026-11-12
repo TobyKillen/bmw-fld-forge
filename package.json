@@ -1,0 +1,37 @@
+{
+  "name": "fdl-forge",
+  "private": true,
+  "packageManager": "npm@11.12.1",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n bridge,web -c cyan,magenta \"npm run dev --workspace=@fdl-forge/bridge\" \"npm run dev --workspace=@fdl-forge/web\"",
+    "bridge": "npm run dev --workspace=@fdl-forge/bridge --",
+    "dump:vehicle": "tsx scripts/dump-vehicle.ts",
+    "dump:vehicle:full": "tsx scripts/dump-vehicle.ts --deep",
+    "format:snapshot": "tsx scripts/format-vehicle-snapshot.ts",
+    "identify:idrive": "tsx scripts/identify-idrive.ts",
+    "car:shell": "tsx scripts/car-shell.ts",
+    "exhaust:flap": "tsx scripts/exhaust-flap.ts",
+    "scan:dids": "tsx scripts/scan-dids.ts",
+    "build": "npm run build --workspaces --if-present",
+    "test": "vitest run",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "validate": "npm run lint && npm run typecheck && npm test && npm run build"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@types/node": "^24.10.1",
+    "concurrently": "^9.2.1",
+    "eslint": "^9.39.1",
+    "eslint-config-prettier": "^10.1.8",
+    "prettier": "^3.7.4",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.48.1",
+    "vitest": "^4.0.15"
+  }
+}
