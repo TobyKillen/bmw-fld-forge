@@ -1,0 +1,21 @@
+node_modules
+.next
+dist
+coverage
+.env
+backups/
+*.log
+
+# Generated vehicle data. These files can contain VINs, network addresses,
+# telemetry, ECU identities and raw diagnostic responses. Never commit them.
+dumps/
+logs/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# Local build/editor state
+*.tsbuildinfo
+.DS_Store
+.idea/
+.vscode/

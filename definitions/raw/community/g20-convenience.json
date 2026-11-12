@@ -1,0 +1,1 @@
+[{"id":"auto-start-stop-memory","function":"TCM_MSA_MEMORY","source":{"name":"community-g20-cheat-sheet","confidence":"community"},"writable":false},{"id":"default-drive-mode","function":"FesPiaDefaultLastUserMode","source":{"name":"community-g20-cheat-sheet","confidence":"community"},"writable":false}]
