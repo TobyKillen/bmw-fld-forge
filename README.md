@@ -292,6 +292,10 @@ Keep contributions narrowly scoped and include tests for protocol parsing or bin
 
 When reporting a vehicle-specific issue, provide the minimum information needed and redact identifiers in both decoded text and raw hexadecimal data.
 
+## Licence
+
+Released under the [MIT License](LICENSE). It covers this repository's own code, not BMW software, diagnostic data or third-party tuning products.
+
 ## Legal and warranty notice
 
 Vehicle diagnostics and coding may affect warranty coverage, regulatory compliance and roadworthiness. Laws vary by jurisdiction. This repository provides software and research notes without warranty. It does not grant rights to BMW software, diagnostic databases or third-party tuning products.

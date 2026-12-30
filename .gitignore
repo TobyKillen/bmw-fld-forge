@@ -4,6 +4,7 @@ dist
 coverage
 .env
 backups/
+!packages/backups/
 *.log
 
 # Generated vehicle data. These files can contain VINs, network addresses,
