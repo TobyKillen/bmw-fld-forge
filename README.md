@@ -288,6 +288,8 @@ The tool refuses to continue if speed cannot be verified, speed is non-zero, vol
 
 ## Contributing
 
+Start with [CONTRIBUTING.md](CONTRIBUTING.md), the [Code of Conduct](CODE_OF_CONDUCT.md) and the [security policy](SECURITY.md).
+
 Keep contributions narrowly scoped and include tests for protocol parsing or binary transformations. Never commit proprietary BMW data, VINs, diagnostic dumps, credentials or copied commercial coding databases. New community definitions must include provenance and must remain non-writable until their storage metadata and compatibility rules have been independently verified.
 
 When reporting a vehicle-specific issue, provide the minimum information needed and redact identifiers in both decoded text and raw hexadecimal data.
